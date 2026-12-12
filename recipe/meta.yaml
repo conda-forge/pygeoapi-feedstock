@@ -1,14 +1,14 @@
 {% set python_min = "3.12" %}
 {% set name = "pygeoapi" %}
-{% set version = "0.24.0" %}
+{% set version = "0.25.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pygeoapi-{{ version }}.tar.gz
-  sha256: 00cf5c88776284780bb8bcc82f4f48c52d25ddfefc9ba1a65a8f3f811670a0a3
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pygeoapi-{{ version }}.tar.gz
+  sha256: db858a07bab5c1a9c12e9e855b8c041b8f81424bb09cc70bf366352f64b3c3cd
 
 build:
   entry_points:
