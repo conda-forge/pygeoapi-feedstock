@@ -3,7 +3,7 @@ About pygeoapi-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/pygeoapi-feedstock/blob/main/LICENSE.txt)
 
-Home: https://pygeoapi.io
+Home: https://pygeoapi.io/
 
 Package license: MIT
 
